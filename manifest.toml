@@ -45,8 +45,8 @@ ram.runtime = "50M"
 [resources]
     # Release web officielle de WordCraft (wordcraft-web-<version>.zip)
     [resources.sources.main]
-    url = "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-web-0.19.1.zip"
-sha256 = "4124c4979e85619f00c12129b87164c841befeffafd752ab07cfe6ddc02a051a"
+    url = "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-web-0.20.1.zip"
+sha256 = "e35eda1534317c41ba40d3680a5a59bc9d52e28dd91237298401404d60205081"
     in_subdir = true
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "^wordcraft-web-.*\\.zip$"
