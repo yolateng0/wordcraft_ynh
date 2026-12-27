@@ -1,4 +1,7 @@
 
+<p align="center">
+  <img src="wordcraft-nightly.ico" alt="WordCraft logo" width="160">
+</p>
 # WordCraft for YunoHost [EN] 
 
 YunoHost package for [WordCraft](https://github.com/storytold/wordcraft), an open-source word processor (.docx) that runs in the browser via WebAssembly.
