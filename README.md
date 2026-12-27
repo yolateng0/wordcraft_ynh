@@ -1,5 +1,34 @@
-# WordCraft pour YunoHost
+[EN] # WordCraft for YunoHost
 
+YunoHost package for [WordCraft](https://github.com/storytold/wordcraft), an open-source word processor (.docx) that runs in the browser via WebAssembly.
+
+This package downloads the official web release (`wordcraft-web-<version>.zip`) and serves it with NGINX.
+
+## Installation
+
+```sh
+yunohost app install https://github.com/yolateng0/wordcraft_ynh
+```
+
+## SSO and LDAP
+
+WordCraft does not have user accounts. Authentication is handled by the YunoHost SSO portal, backed by the server’s LDAP directory.
+
+- By default, the app is available to **YunoHost users** (`all_users` permission).
+- You can restrict access to a group or make the app public, either during installation or later. See [doc/ADMIN_fr.md](doc/ADMIN_fr.md).
+
+## Updating to a New Version of WordCraft
+
+1. In `manifest.toml`, update the version in `url` (the `vX.Y.Z` tag and the filename).
+2. Update `sha256` using the `wordcraft-web-X.Y.Z.zip` entry in the release’s `SHA256SUMS.txt` file.
+3. Update `version` (for example, `0.18.1~ynh1`).
+4. On the server, run: `yunohost app upgrade wordcraft -u https://github.com/yolateng0/wordcraft_ynh`
+
+## License
+
+The package is MIT-licensed; WordCraft is licensed under MIT OR Apache-2.0.# WordCraft pour YunoHost
+
+[FR] # WordCraft pour YunoHost
 Paquet YunoHost pour [WordCraft](https://github.com/storytold/wordcraft), un traitement de texte
 open source (.docx) qui tourne dans le navigateur via WebAssembly.
 
