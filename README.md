@@ -28,6 +28,7 @@ WordCraft does not have user accounts. Authentication is handled by the YunoHost
 ## License
 
 The package is MIT-licensed; WordCraft is licensed under MIT OR Apache-2.0.# WordCraft pour YunoHost
+...
 
  # WordCraft pour YunoHost [FR]
 Paquet YunoHost pour [WordCraft](https://github.com/storytold/wordcraft), un traitement de texte
