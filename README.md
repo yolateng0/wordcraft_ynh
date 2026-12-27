@@ -1,4 +1,5 @@
-[EN] # WordCraft for YunoHost
+
+# WordCraft for YunoHost [EN] 
 
 YunoHost package for [WordCraft](https://github.com/storytold/wordcraft), an open-source word processor (.docx) that runs in the browser via WebAssembly.
 
@@ -28,7 +29,7 @@ WordCraft does not have user accounts. Authentication is handled by the YunoHost
 
 The package is MIT-licensed; WordCraft is licensed under MIT OR Apache-2.0.# WordCraft pour YunoHost
 
-[FR] # WordCraft pour YunoHost
+ # WordCraft pour YunoHost [FR]
 Paquet YunoHost pour [WordCraft](https://github.com/storytold/wordcraft), un traitement de texte
 open source (.docx) qui tourne dans le navigateur via WebAssembly.
 
